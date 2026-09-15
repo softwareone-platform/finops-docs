@@ -118,17 +118,21 @@ When creating the role, use the following settings:
 {% code lineNumbers="true" %}
 ```json
 {
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Effect": "Allow",
-            "Principal": {
-                "AWS": "arn:aws:iam::654035049067:user/ffc-service-user"
-            },
-            "Action": "sts:AssumeRole"
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "arn:aws:iam::ACCOUNT_ID:root"
+      },
+      "Action": "sts:AssumeRole",
+      "Condition": {
+        "StringEquals": {
+          "sts:ExternalId": "YOUR_GENERATED_EXTERNAL_ID"
         }
-    ]
-}
+      }
+    }
+  ]
 ```
 {% endcode %}
 

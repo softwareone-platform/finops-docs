@@ -2,7 +2,7 @@
 
 After signing in to FinOps for Cloud, the first thing you’ll see is the **Home** page.
 
-<figure><img src="../../.gitbook/assets/ffc_homepage.png" alt=""><figcaption><p>The Home page in SoftwareOne FinOps for Cloud.</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/Home.png" alt=""><figcaption><p>Home page showing key navigation and interface elements</p></figcaption></figure></div>
 
 ### Home page
 
@@ -35,11 +35,26 @@ The sidebar on the left is the main navigation menu containing these options:
 
 ### Organization selector <a href="#organization-selector" id="organization-selector"></a>
 
-The **Organization** selector is available in the header.&#x20;
+The **Organization** selector is available in the header. It displays your current organization and allows you to switch between organizations.
 
-It displays your current organization and enables you to switch between organizations if you belong to several organizations in FinOps.
+Select **Organization overview** to view all organizations and key information for each one, including its status, such as:
 
-You can also select **Organization overview** for an overview of all organizations and key information for each organization. Organizations that require attention and optimization are marked in red.
+* **Active** – The organization is operational and actively processing data.
+* **Terminated** – The organization remains available for historical reporting but no longer ingests new data.
+
+Organizations that require attention or optimization are highlighted in red. Deleted organizations are not displayed in FinOps for Cloud.
+
+### Language selector <a href="#organization-selector" id="organization-selector"></a>
+
+The **Language** selector is available in the header and allows you to choose your preferred display language.&#x20;
+
+To change the language, select a language from the **Language** list.
+
+The selected language is applied to navigation menus and elements, such as labels, buttons, and other on-screen text.
+
+{% hint style="info" %}
+User interface translations are generated using AI to improve accessibility and usability. If you identify a translation issue, [contact support](../../help-and-support/contact-support.md) and include the relevant language and screen details so we can review it.
+{% endhint %}
 
 ### Documentation and profile buttons
 

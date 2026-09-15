@@ -23,17 +23,19 @@ To add a new data source:
 1. From the left sidebar, select **Data sources**.
 2. On the **Data sources** page, select **Add**.
 
-<figure><img src="../../.gitbook/assets/ffc_data_source (1).png" alt=""><figcaption><p>The Data Sources page  in FinOps for Cloud.</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/data-sources.png" alt=""><figcaption><p>Use the Data sources page to add and manage connected sources.</p></figcaption></figure></div>
 
 3. On the **Connect data source** page, do the following:
-   1. Select the data source you want to add, for example, **AWS**, **Azure**, or **GCP**.&#x20;
+   1. Select the source you want to add, for example, **AWS**, **Azure**, or **GCP**.&#x20;
    2. Select the connection type:
-      1. **AWS** – Choose if you want to connect a root account or a linked account.
-      2. **Azure** – Choose if you want to connect a tenant or a subscription.&#x20;
-      3. **GCP** – Choose if you want to connect a tenant or a project. &#x20;
+      1. **AWS** – Choose whether to connect a root account or a linked account.
+      2. **Azure** – Choose whether to connect a tenant or a subscription.&#x20;
+      3. **GCP** – Choose whether to connect a tenant or a project. &#x20;
 4. Enter the account credentials. The fields and options vary depending on the source you are connecting.
 5. Select **Connect**.
 
-When the data source is connected, the details and cloud expenses of the connected cloud account are displayed on the page.&#x20;
+The **Data sources** page displays connected cloud accounts and subscriptions, including current costs, forecasted costs, billing information, and entitlement status.&#x20;
 
-To view the resource details, select the resource name. You can then see all the properties and manage the data source, including renaming, updating credentials, and disconnecting.
+**Entitled** indicates whether a connected AWS account or Azure subscription is covered by a SoftwareOne service entitlement. When available, the associated entitlement ID is displayed.
+
+To view the details of a connected data source, select its name. You can then view its properties and manage the data source, including renaming it, updating credentials, and disconnecting it.

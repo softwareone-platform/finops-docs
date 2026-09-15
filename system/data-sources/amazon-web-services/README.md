@@ -1,13 +1,13 @@
 # Amazon Web Services
 
-FinOps for Cloud supports both AWS organizations and individual AWS standalone accounts. This topic describesdescibes how you can add your AWS data sources to the FinOps platform.&#x20;
+FinOps for Cloud supports both AWS organizations and individual AWS standalone accounts. This topic describes how you can add your AWS data sources to the FinOps platform.&#x20;
 
 ### Know your account types
 
 FinOps for Cloud supports three account types as described in the following table:
 
 {% hint style="warning" %}
-If you want to add a member account in an AWS Organization to FinOps for Cloud, but you do not have access to the management account, follow the instructions for a [standalone account](./#aws-standalone-accounts).
+If you want to add a member account in an AWS Organization to FinOps for Cloud, but don't have access to the management account, follow the instructions for a [standalone account](./#aws-standalone-accounts).
 {% endhint %}
 
 <table><thead><tr><th width="179" valign="top">Term</th><th valign="top">Definition and use</th></tr></thead><tbody><tr><td valign="top">Management account</td><td valign="top"><p>A management account is an AWS account you use to create your AWS Organization. The owner of the management account is responsible for paying for all usage, data, and resources used by the accounts in the organization.</p><p>A management account is also called a root account, master account, billing account, or payer account.</p><p>In FinOps for Cloud, use this account type when adding an AWS Organization <a href="./#with-access-to-the-management-account">management account</a>.</p></td></tr><tr><td valign="top">Member account</td><td valign="top"><p>A member account is an AWS account, other than the management account, that is part of an AWS Organization. The management account is responsible for paying for all member accounts in the organization.</p><p>A member account is also referred to as a linked account, child account, usage account, or sub-account.</p><p>In FinOps for Cloud, use this account type when adding an AWS Organization member account, <a href="./#with-access-to-the-management-account">and the management account has already been added to FinOps for Cloud</a>.</p></td></tr><tr><td valign="top">Standalone account</td><td valign="top"><p>A standalone account refers to an account that is not part of an AWS Organization. It stands on its own, without being linked to any other accounts for consolidated billing, management, or policy control.</p><p>A standalone account is also referred to as an individual account, non-organizational account, or unlinked account.</p><p>In FinOps for Cloud, use this account type when:</p><ul><li>Adding <a href="./#aws-standalone-accounts">standalone AWS account</a> that is not part of an AWS Organization</li><li>Adding an AWS member account that is part of an AWS Organization, <a href="./#without-access-to-the-management-account">but access to the management account is not available</a>.</li></ul></td></tr></tbody></table>
