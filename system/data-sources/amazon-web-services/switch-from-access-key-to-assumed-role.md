@@ -5,7 +5,7 @@ description: >-
   using an access key to use an assumed role.
 ---
 
-# Switch from Access Key to Assumed Role
+# Switch from access key to assumed role
 
 For more information on access keys vs assumed roles, read our documentation here: [.](./ "mention").
 
@@ -23,7 +23,7 @@ If you are changing an AWS Organizations management account, this will also affe
 {% step %}
 #### Create a new IAM role
 
-If you're currently using access keys, you may not have configured an IAM role with a trust policy. To do this, follow the instructions under **Creating a new IAM role** on this page: [#aws-iam-assumed-role](configure-aws-access.md#aws-iam-assumed-role "mention")
+If you are currently using access keys, you may not have configured an IAM role with a trust policy. To do this, follow the instructions under **Creating a new IAM role** on this page: [#aws-iam-assumed-role](configure-aws-access.md#aws-iam-assumed-role "mention")
 {% endstep %}
 
 {% step %}
