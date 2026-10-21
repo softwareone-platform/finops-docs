@@ -38,7 +38,7 @@ Disconnecting a data source results in the loss of any historical data associate
 
 <summary>Where can I view my invoices?</summary>
 
-You can view your invoices on the **Invoices** page in the Marketplace Platform. The page is located under **Billing** in the main navigation menu. To learn more, see [Invoices](https://docs.platform.softwareone.com/modules-and-features/billing/invoices).
+You can view your invoices on the **Billing** > [Invoices](https://docs.platform.softwareone.com/modules-and-features/billing/invoices) page in the Marketplace.&#x20;
 
 FinOps for Cloud is billed monthly, typically on the 1st of each month or the next business day.
 

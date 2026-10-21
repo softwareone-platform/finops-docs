@@ -4,7 +4,7 @@
 
 <summary>How do I add a data source?</summary>
 
-Data sources can be added using the **Add** option on the Data Sources page. For more details, see [Add Data Sources](../../finops-for-cloud/getting-started/data-sources.md).
+You can add a data source using the **Add** option on the **Data sources** page. For details, see [Add data sources](../../finops-for-cloud/getting-started/data-sources.md).
 
 </details>
 
@@ -24,14 +24,14 @@ Yes, adding a data source involves certain prerequisites depending on the type o
 
 <summary>I have connected my data source, but I can't view any cost or usage data.</summary>
 
-This can occur due to a mismatch between the currency you selected when ordering the FinOps for Cloud subscription from the Marketplace and the currency used by your cloud provider for billing.
+This happens due to a mismatch between the currency you selected when ordering the FinOps for Cloud subscription from the Marketplace and the currency used by your cloud provider for billing.
 
-To avoid discrepancies, your organization currency must match the currency of the data source. Selecting a different currency may prevent the data source from being added or could result in no cost and usage data being displayed.
+To avoid discrepancies, your organization's currency must match the data source's currency. Selecting a different currency may prevent the data source from being added or could result in no cost and usage data being displayed.
 
-To resolve this issue, you must cancel your current agreement and create a new one with the correct currency. For more details, see the following links in the SoftwareOne Marketplace Platform documentation:
+To resolve this issue, you must cancel your current agreement and create a new one with the correct currency. For details, see the following links:
 
 * [Order FinOps for Cloud from Marketplace](https://docs.platform.softwareone.com/extensions/finops-for-cloud/order-finops-for-cloud-from-marketplace)
-* [Cancel Your FinOps for Cloud Order](https://docs.platform.softwareone.com/extensions/finops-for-cloud/cancel-your-finops-order)
+* [Cancel your FinOps for Cloud order](https://docs.platform.softwareone.com/extensions/finops-for-cloud/cancel-your-finops-order)
 
 </details>
 
@@ -39,7 +39,7 @@ To resolve this issue, you must cancel your current agreement and create a new o
 
 <summary>What's the difference between terminating a FinOps for Cloud subscription vs disconnecting a data source?</summary>
 
-If you choose to cancel your FinOps for Cloud subscription, you will no longer be able to sign in to FinOps for Cloud, and all of your data will be permanently deleted. For more details, see [Cancel Your FinOps Order](https://docs.platform.softwareone.com/extensions/finops-for-cloud/cancel-your-finops-order).&#x20;
+If you choose to cancel your FinOps for Cloud subscription, you will no longer be able to sign in to FinOps for Cloud, and all of your data will be permanently deleted. For more details, see [Cancel your FinOps for Cloud order](https://docs.platform.softwareone.com/extensions/finops-for-cloud/cancel-your-finops-order).&#x20;
 
 Alternatively, if you remove a data source, only that specific data source will be affected. You’ll still have access to FinOps for Cloud and your other data sources. For removed data sources, you will be charged until the date of removal.
 
@@ -65,9 +65,7 @@ For any other accounts not covered by an Essentials agreement, a standard 4% con
 
 <summary>How do I onboard multiple subscriptions at once into FinOps for Cloud?</summary>
 
-You can proceed with the tenant-level integration via data sources. However, you will still need to perform role assignment and grant the **Reader** role to each subscription.
-
-To learn more, see [Microsoft Azure](../../system/data-sources/microsoft-azure/).
+You can proceed with the tenant-level integration via data sources. However, you must perform role assignment and grant the **Reader** role to each subscription. For details, see [Microsoft Azure](../../system/data-sources/microsoft-azure/).
 
 </details>
 
@@ -75,7 +73,7 @@ To learn more, see [Microsoft Azure](../../system/data-sources/microsoft-azure/)
 
 <summary>How does the Billing Reimport option work? </summary>
 
-The **Billing Reimport** option is available on the details page of a data source.
+The **Billing Reimport** option is available on the data source details page.
 
 Using this option, you can manually reimport your billing data starting from a specific date. Data can be reimported only if:
 
@@ -83,7 +81,7 @@ Using this option, you can manually reimport your billing data starting from a s
 * You have made configuration or permission-related changes that require reimporting data to reflect those updates.
 * You need historical billing data from months not previously imported.
 
-For details on how to perform a billing reimport, see [Reimport Billing](../../system/data-sources/manage-data-sources/reimport-billing.md).
+For details, see [Reimport Billing](../../system/data-sources/manage-data-sources/reimport-billing.md).
 
 </details>
 
@@ -91,7 +89,7 @@ For details on how to perform a billing reimport, see [Reimport Billing](../../s
 
 <summary>How do I disconnect a data source?</summary>
 
-To remove a data source, use the **Disconnect** option on the details page of a data source you want to remove. To learn more, see [Disconnect Data Source](../../system/data-sources/manage-data-sources/disconnect-data-source.md).
+To remove a data source, use the **Disconnect** option on the data source details page. For details, see [Disconnect data source](../../system/data-sources/manage-data-sources/disconnect-data-source.md).
 
 </details>
 

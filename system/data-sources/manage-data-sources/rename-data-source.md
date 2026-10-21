@@ -1,6 +1,8 @@
-# Rename data sources
+# Rename data source
 
 The **Rename** option on the details page of a data source allows you to update the name displayed for that source.
+
+### Rename data source
 
 To rename a data source:
 
@@ -10,3 +12,4 @@ To rename a data source:
 4. Enter the new name, then select **Save**.&#x20;
 
 The updated name is now displayed in FinOps for Cloud. Note that the previous data source name might still appear in historical data.
+

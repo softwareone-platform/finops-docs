@@ -46,7 +46,7 @@ When you place an order for a FinOps for Cloud subscription, you’ll automatica
 
 You’ll be notified via email 7 days before your trial ends, so you have time to decide whether to continue.&#x20;
 
-If you want to extend your trial period, contact [Marketplace Platform Support](../contact-support.md).
+If you want to extend your trial period, [contact support](../contact-support.md).
 
 </details>
 
@@ -56,7 +56,7 @@ If you want to extend your trial period, contact [Marketplace Platform Support](
 
 Use the following links to get started:&#x20;
 
-1. [Order FinOps for Cloud from Marketplace](https://docs.platform.softwareone.com/extensions/finops-for-cloud/order-finops-for-cloud-from-marketplace)
+1. [Order FinOps for Cloud from the Marketplace](https://docs.platform.softwareone.com/extensions/finops-for-cloud/order-finops-for-cloud-from-marketplace)
 2. [Access your organization](../../finops-for-cloud/getting-started/access-your-organization.md)
 3. [Get familiar with the user interface](../../finops-for-cloud/getting-started/overview.md)
 4. [Invite users to your organization](../../finops-for-cloud/getting-started/invite-users-to-your-organization.md)
@@ -78,7 +78,7 @@ Currently, we support Amazon Web Services, Google Cloud Platform, and Microsoft 
 
 Notification emails are sent to individuals who have opted to receive alerts.&#x20;
 
-These notifications can be managed from the **Settings** page. For more information, see [Manage Email Notifications](../../system/settings/manage-email-notifications.md).
+These notifications can be managed from the **Settings** page. For details, see [Manage Email Notifications](../../system/settings/manage-email-notifications.md).
 
 </details>
 
@@ -88,9 +88,9 @@ These notifications can be managed from the **Settings** page. For more informat
 
 You can download your resources, charts, and lists of users.
 
-* To download your charts, use the **Export chart** option on the **Resources** page. The charts will be downloaded as PNG files. To learn more, see [Export chart](../../policies/anomaly-detection/export-chart.md).
-* To download your list of users, use the **Download** option on the **User Management** page. You can download the list as a spreadsheet or a JSON file. To learn more, see [Download Users](../../system/user-management/download-users.md).
-* To download the Cost Explorer data as a PDF, select the **Download** option on the **Cost Explorer** page. To learn more, see [Cost Explorer](../../analysis/cost-explorer.md).
+* To download your charts, use the **Export chart** option on the **Resources** page. The charts will be downloaded as PNG files. For details, see [Export chart](../../policies/anomaly-detection/export-chart.md).
+* To download your list of users, use the **Download** option on the **User Management** page. You can download the list as a spreadsheet or a JSON file. For details, see [Download Users](../../system/user-management/download-users.md).
+* To download the Cost Explorer data as a PDF, select the **Download** option on the **Cost Explorer** page. For details, see [Cost Explorer](../../analysis/cost-explorer.md).
 
 </details>
 
