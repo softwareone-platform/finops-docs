@@ -16,31 +16,25 @@ Additionally, if you plan to add individual Azure subscriptions rather than the 
 
 ### Create the app registration
 
-More information about creating app registrations can be found here: [https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app)
+To create a single-tenant app registration (restricted to your organization's Microsoft Entra tenant), see [Register an application in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app).
 
-To create the app registration, follow these steps:
+We recommend naming the app registration **FinOpsForCloud**. After creating it, make a note of the following for use in FinOps for Cloud:
 
-1. Sign in to the Azure Portal with a user that has enough permissions to create an app registration.
-2. Browse to **Entra ID** > **App registrations** and select **New registration**.
-3. Provide a name for the application. We recommend `FinOpsForCloud` .
-4. Under **Supported account types**, select **Accounts in this organizational directory only**.
-5. Select **Register** to complete the app registration.
-
-On the app registration **Overview** page, make a note of:
-
-1. The **Application (client) ID**.
-2. The **Directory (tenant) ID**.
+* Application (client) ID
+* Directory (tenant) ID
 
 ### Create a client secret
 
-More information about creating a client secret can be found here: [https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-credentials?tabs=client-secret](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-credentials?tabs=client-secret)
+To create a client secret:
 
 1. On the `FinOpsForCloud` app registration **Overview** page, expand the **Manage** menu on the left and click **Certificates & secrets**.
 2. Select **New client secret** and add a description for your secret.
 3. Select an expiration for the secret. SoftwareOne recommends setting an expiration value of less than 12 months.
 4. Select **Add**.
 
-Make a note of the client secret **Value** for use in FinOps for Cloud. This secret value is _never displayed again_ after you leave this page.
+Make a note of the client secret **Value** for use in FinOps for Cloud. This secret value is never displayed again after you leave this page.
+
+For more details on creating a client secret, see [Add and manage application credentials in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-credentials?tabs=client-secret).
 
 ### Find your subscription IDs
 
