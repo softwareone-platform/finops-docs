@@ -6,6 +6,20 @@ description: >-
 
 # Release notes
 
+## Release Date: 15 December 2026
+
+### Support for FOCUS data imports
+
+FinOps for Cloud now supports importing cost and usage data in the FinOps Open Cost and Usage Specification (FOCUS) format.
+
+You can use FOCUS datasets to onboard and analyze cost data from supported FOCUS-compatible sources. This extends visibility beyond the native integrations provided by cloud providers. The imported data is standardized according to the FOCUS standard, enabling consistent reporting and analysis across different technology providers.
+
+FOCUS imports are configured as dedicated data sources, and the imported data is available for cost visibility and analysis within FinOps for Cloud. Existing native integrations with Azure, AWS, and GCP remain supported and unchanged.&#x20;
+
+Note that support for provider-specific capabilities may vary depending on the information available in the imported FOCUS dataset.
+
+***
+
 ## Release Date: 15 September 2026
 
 ### Date range filtering and report export in Pools
@@ -82,7 +96,7 @@ You can now download insights directly from recommendation tiles, making it easi
 ### Fixes
 
 * Removed all usages of the deprecated ADAL authentication library and upgraded all Microsoft authentication to MSAL. This is Microsoft's recommended library for all new development. For more details, see [Microsoft Learn](https://learn.microsoft.com/en-us/entra/identity-platform/msal-migration).
-* Minor improvements to **AWS Assumed Role** data source for better reliability.
+* Minor improvements to the **AWS Assumed Role** data source for better reliability.
 * Various stability, reliability, and performance improvements.
 
 ***
