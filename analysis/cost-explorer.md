@@ -4,7 +4,7 @@ The **Cost explorer** feature contains tools and options to help you analyze cos
 
 Using this feature, you can view your total expenses for the selected period and compare them with the total expenses from the previous period. You can also view a chart of your expense data to understand your overall spending and identify any trends or changes in your spending patterns.
 
-<figure><img src="../.gitbook/assets/ffc_cost_explorer.png" alt=""><figcaption><p>Use the Cost Explorer to analyze your costs and expenses.</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/ffc_cost_explorer.png" alt=""><figcaption><p>Use Cost Explorer to analyze your costs and expenses.</p></figcaption></figure></div>
 
 The Cost Explorer contains the following options to display a breakdown of your expenses:
 

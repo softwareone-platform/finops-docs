@@ -1,8 +1,8 @@
-# Comparing FinOps for Cloud and Spend Management
+# FinOps for Cloud vs Spend Management
 
 FinOps for Cloud is SoftwareOne's cloud management tool offering comprehensive insights into your cloud infrastructure.&#x20;
 
-If you have previously used SoftwareOne's Cloud Spend Management for managing your cloud expenses, this topic will help you understand the key differences between FinOps for Cloud and Cloud Spend Management.&#x20;
+If you previously used SoftwareOne's Cloud Spend Management to manage your cloud expenses, this topic will help you understand the key differences between FinOps for Cloud and Cloud Spend Management.&#x20;
 
 ### Integration with cloud vendors
 

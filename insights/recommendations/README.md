@@ -16,7 +16,7 @@ Recommendations also contain one of the following symbols:
 * A green symbol <img src="../../.gitbook/assets/ffc_icon.png" alt="" data-size="line"> indicates that there are no recommendations or your potential savings are zero.
 * An orange symbol <img src="../../.gitbook/assets/icon_warning (1).png" alt="" data-size="line"> appears when certain items require attention, for instance, if there are inactive IAM users in your organization.
 
-## Additional actions
+### Additional actions
 
 On the **Recommendations** page, you can do the following:
 

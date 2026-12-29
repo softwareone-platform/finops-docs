@@ -6,7 +6,7 @@
 
 * [Overview](finops-for-cloud/overview/README.md)
   * [How FinOps for Cloud works](finops-for-cloud/overview/how-finops-for-cloud-works.md)
-  * [Comparing FinOps for Cloud and Spend Management](finops-for-cloud/overview/comparing-finops-for-cloud-and-spend-management.md)
+  * [FinOps for Cloud vs Spend Management](finops-for-cloud/overview/comparing-finops-for-cloud-and-spend-management.md)
 * [Getting started](finops-for-cloud/getting-started/README.md)
   * [Access your organization](finops-for-cloud/getting-started/access-your-organization.md)
   * [Invite users to your organization](finops-for-cloud/getting-started/invite-users-to-your-organization.md)

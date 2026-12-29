@@ -1,12 +1,12 @@
 # Navigate the user interface
 
-After signing in to FinOps for Cloud, the first thing you’ll see is the **Home** page.
+After signing in to FinOps for Cloud, you will see the Home page first.
+
+The **Home** page is a dashboard displaying your organization’s current spending and projected expenses for the upcoming month.&#x20;
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/Home.png" alt=""><figcaption><p>Home page showing key navigation and interface elements</p></figcaption></figure></div>
 
 ### Home page
-
-The **Home** page is a dashboard that displays your organization’s current spending and projected expenses for the upcoming month.&#x20;
 
 The following sections are available on the dashboard. Note that selecting the forward arrow<img src="../../.gitbook/assets/icon_arrow.png" alt="<svg xmlns=&#x22;http://www.w3.org/2000/svg&#x22; height=&#x22;24px&#x22; viewBox=&#x22;0 -960 960 960&#x22; width=&#x22;24px&#x22; fill=&#x22;#472AFF&#x22;><path d=&#x22;m321-80-71-71 329-329-329-329 71-71 400 400L321-80Z&#x22;/></svg>" data-size="line">opens up the details page for that section:
 

@@ -9,7 +9,7 @@ The data on this page is continuously updated, so you can monitor and track even
 * Invitations sent to new account members.
 * Resource discovery failures.
 
-<figure><img src="../.gitbook/assets/ffc_events_page.png" alt=""><figcaption><p>Events page in FinOps for Cloud.</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/ffc_events_page.png" alt=""><figcaption><p>Events page in FinOps for Cloud.</p></figcaption></figure></div>
 
 In addition to viewing a list of events, you can also search for a specific event, filter the events based on severity, and select an event to view detailed event information.
 

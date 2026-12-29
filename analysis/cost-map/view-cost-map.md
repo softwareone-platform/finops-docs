@@ -2,14 +2,17 @@
 
 The cost map enables you to visualize your cloud expenses by region/location and service, so you can detect areas with high spending across cloud providers.&#x20;
 
-A cost map can also be used to view data transfer and connectivity costs.
+You can also use the cost map to view data transfer and connectivity costs.
 
-To view the cost map:&#x20;
+### View the cost map
 
-1. From the left sidebar, navigate to **Cost map**.
-2. (Optional) Adjust the date range to display data for a specific period.&#x20;
+To view and explore the cost map:&#x20;
+
+1. From the left sidebar, select **Cost map**.
+2. (Optional) Adjust the date range to display costs for a specific period.&#x20;
 3. Use the [Region cost map](./#region-cost-map) to visualize your spending geographically across cloud deployments:
-   * Hover over a circle to see detailed expense information. Use the **Show resources** link to open the **Resources** page and view all corresponding resources.
+   * Hover over a circle to view detailed information.&#x20;
+   * Select **Show resources** to open the **Resources** page and view the corresponding resources.
    * Toggle between the full-screen and regular view.
-   * Use the **Summary by region** table to view details, such as expenses for your specified time period, the percentage of total expenses, and related cloud resources.&#x20;
-4. Select the [Network traffic cost map](./#network-traffic-cost-map) to analyze costs associated with data transfer and connectivity.
+4. Use the **Summary by region** table to review regional spending, including total costs for the selected period, the percentage of overall costs, and associated cloud resources.
+5. Select the [Network traffic cost map](./#network-traffic-cost-map) to analyze costs associated with data transfer and connectivity.

@@ -1,8 +1,8 @@
 # Getting started
 
-FinOps for Cloud is a SaaS product that is built on top of Optscale [open source](../../help-and-support/open-source.md).&#x20;
+FinOps for Cloud is a SaaS product built using Optscale [open source](../../help-and-support/open-source.md).&#x20;
 
-It enables you to optimize cloud spending by providing real-time insights, budget tracking, and cost management. You can also allocate resources, control expenses, and drive financial accountability across cloud environments.&#x20;
+It helps you optimize cloud spending with real-time insights, budget tracking, and cost management. You can also allocate resources, control expenses, and drive financial accountability across cloud environments.&#x20;
 
 See the following links to get started:
 

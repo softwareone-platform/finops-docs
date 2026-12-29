@@ -24,11 +24,11 @@ To apply constraints to a resource:
 1. On the **Resources** page, select the required resource.
 2. On the resource details page, select the **Constraints** tab.
 
-<figure><img src="../../.gitbook/assets/resources_constraints.png" alt=""><figcaption><p>The Constraints tab on the resource details page.</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/resources_constraints.png" alt=""><figcaption><p>The Constraints tab on the resource details page.</p></figcaption></figure></div>
 
 3. Use the slider to enable the required setting. Then, select Edit to enter the value. When done, select <img src="../../.gitbook/assets/icon_check.png" alt="pencil" data-size="line"> to save your changes.
 
-<figure><img src="../../.gitbook/assets/resources_constraints_tab.png" alt=""><figcaption><p>Available constraint type</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/resources_constraints_tab.png" alt=""><figcaption><p>Available constraint type</p></figcaption></figure></div>
 
 {% hint style="info" %}
 If a resource doesn't have a specific constraint set, it inherits the policies from its Pool. However, the resource owner or manager can override an existing Pool constraint policy for an individual resource by issuing a custom constraint for any given asset.
