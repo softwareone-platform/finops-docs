@@ -8,9 +8,9 @@ When a new rule is added, it's always prioritized across the organization. It me
 
 To configure a new assignment rule:
 
-1. Navigate to the **Add automatic Resource Assignment Rule** page using one of the following steps:
-   * Open the **Pools** page and select **Configure assignment rules**. Next, on the **Assignment rules** page, select **Add**.
-   * Open the **Resources** page and select a resource. On the resource's details page, select **Add assignment rule**.
+1. Open the **Add automatic Resource Assignment Rule** page. To open the page:
+   * Go to **Pools**, then select **Configure assignment rules**. On the **Assignment rules** page, select **Add**.
+   * Go to **Resources** and select a resource. On the resource details page, select **Add assignment rule**.
 2. Under **Name**, enter a name for the rule.
 3. Under **Conditions**, select all conditions that must be fulfilled for the rule to become applicable. The following conditions are available:
 

@@ -1,4 +1,4 @@
-# Add your Azure subscriptions to FinOps for Cloud
+# Add Azure subscriptions to FinOps for Cloud
 
 The final step in configuring your Azure subscriptions for FinOps for Cloud is to add the Azure data sources.
 
@@ -6,21 +6,20 @@ The final step in configuring your Azure subscriptions for FinOps for Cloud is t
 
 To add individual Azure subscriptions to FinOps for Cloud, follow these steps:
 
-1. In FinOps for Cloud, navigate to **System** > **Data sources**.
-2. Click **+ Add** and select **Azure**.
+1. Go to **Data sources**.
+2. Select **+ Add**, then select **Azure**.
 3. Under **Connection type**, select **Subscription**.
 4. Enter the details in the [configure-azure-access.md](configure-azure-access.md "mention") steps.
-5. Repeat this process for each Azure subscription to be added.
+5. Repeat this process for each Azure subscription you want to add.
 
 ### Add an Azure tenant to FinOps for Cloud
 
 To add an Azure tenant to FinOps for Cloud, follow these steps:
 
-1. In FinOps for Cloud, navigate to **System** > **Data sources**.
-2. Click **+ Add** and select **Azure**.
+1. Go to **Data sources**.
+2. Select **+ Add**, then select **Azure**.
 3. Under **Connection type**, select **Tenant**.
-4. Enter the details record in the [configure-azure-access.md](configure-azure-access.md "mention") steps.
-5. This step only needs to be performed once. FinOps for Cloud will automatically discover all configured Azure subscriptions in the tenant.
+4. Enter the details recorded in the [configure-azure-access.md](configure-azure-access.md "mention") steps. This step only needs to be performed once. FinOps for Cloud will automatically discover all configured Azure subscriptions in the tenant.
 
 ### Next steps
 

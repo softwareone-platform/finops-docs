@@ -10,9 +10,9 @@ Each rule displays key information, including its **Name**, **Owner**, and **Con
 
 To view the assignment rules for a pool:
 
-1. Navigate to the **Pools** page.&#x20;
-2. Select the desired pool group or subpool.
-3. Select the **Assignment rules** tab. All assignment rules that have the given pool as a target are displayed.
-4. (Optional) Select **See all assignment rules** to navigate to the main assignment rules listing page, where you can manage all rules across different pools.
+1. Go to **Pools**.&#x20;
+2. Select a pool group or subpool.
+3. Select the **Assignment rules** tab. All assignment rules with the given pool as a target are displayed.
+4. (Optional) Select **See all assignment rules** to open the assignment rules listing page, where you can manage all rules across different pools.
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/pool_related_assignment_rules.png" alt=""><figcaption><p>Assignment rules for a pool.</p></figcaption></figure></div>

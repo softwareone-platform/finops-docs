@@ -2,7 +2,7 @@
 
 Microsoft stores up to 13 months of billing data. To perform a billing reimport in FinOps for Cloud:
 
-1. Navigate to the **Data sources** page.
+1. Go to **Data sources**.
 2. Select the Azure data source, then select **Billing reimport**.
 3. In **Import from**, choose the start date of your historical billing data.
 4. Select **Schedule import**.

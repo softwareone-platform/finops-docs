@@ -20,10 +20,10 @@ Before performing a billing reimport, note the following points:
 
 To manually trigger a billing data reimport:
 
-1. In FinOps for Cloud, navigate to the **Data sources** page.&#x20;
-2. Select the desired data source.&#x20;
-3. On the details page of the selected data source, select **Billing reimport**.
+1. Go to **Data sources**.&#x20;
+2. Select a data source.&#x20;
+3. On the data source details page, select **Billing reimport**.
 4. Choose the start date from which you want historical data imported, then select **Set**.
 5. Select **Schedule import** to start the reimport process.
 
-<figure><img src="../../../.gitbook/assets/aws_billing_reimport.png" alt=""><figcaption><p>Schedule import option.</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/aws_billing_reimport.png" alt=""><figcaption><p>Schedule import option.</p></figcaption></figure></div>

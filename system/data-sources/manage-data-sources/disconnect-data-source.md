@@ -1,4 +1,4 @@
-# Disconnect data sources
+# Disconnect data source
 
 The **Disconnect** option on the details page of a data source lets you disconnect and remove a data source from FinOps for Cloud.&#x20;
 
@@ -12,7 +12,7 @@ Disconnecting a data source removes all historical data associated with that sou
 
 To disconnect a data source from FinOps for Cloud:
 
-1. In FinOps for Cloud, navigate to the **Data sources** page.&#x20;
+1. Go to **Data sources**.&#x20;
 2. Select the data source you want to disconnect.
 3. On the details page of the selected data source, select **Disconnect**.
-4. Select **Disconnect** again to confirm the action.
+4. Select **Disconnect** again to confirm.

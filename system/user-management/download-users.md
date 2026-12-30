@@ -8,7 +8,7 @@ The downloaded file includes user details such as user ID, first and last name, 
 
 To download a list of users:
 
-1. From the left sidebar, select **User management**.
+1. Go to **User management**.
 2. Select **Download**.
 3. Select either **XLSX spreadsheet** or **JSON file** to start the download.
 

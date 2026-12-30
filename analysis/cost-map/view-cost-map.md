@@ -8,7 +8,7 @@ You can also use the cost map to view data transfer and connectivity costs.
 
 To view and explore the cost map:&#x20;
 
-1. From the left sidebar, select **Cost map**.
+1. Go to **Cost map**.
 2. (Optional) Adjust the date range to display costs for a specific period.&#x20;
 3. Use the [Region cost map](./#region-cost-map) to visualize your spending geographically across cloud deployments:
    * Hover over a circle to view detailed information.&#x20;

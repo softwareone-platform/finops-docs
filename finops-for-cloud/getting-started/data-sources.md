@@ -2,9 +2,9 @@
 
 To start monitoring your cloud resources, you must connect your billing source to FinOps for Cloud. The supported data sources include Amazon Web Services, Google Cloud Platform, and Microsoft Azure.&#x20;
 
-The onboarding process in FinOps requires you to meet certain prerequisites based on the data source you want to add. These prerequisites can differ depending on the source.
+The onboarding process requires you to meet certain prerequisites based on the data source you want to add. These prerequisites may vary depending on the source.
 
-Additionally, you might need to complete certain tasks on the cloud provider's side and some in FinOps for Cloud. For instance, if you are connecting an AWS source, you must create Cost and Usage Reports, configure policies in the AWS console, and then add your AWS account to FinOps.&#x20;
+Additionally, you might need to complete certain tasks on the cloud provider's side and some in FinOps for Cloud. For example, when connecting an AWS source, you must create Cost and Usage Reports, configure policies in the AWS console, and then add your AWS account to FinOps for Cloud.&#x20;
 
 ### Add a data source
 
@@ -20,18 +20,18 @@ Then, follow the steps in this section to add your data source to FinOps for Clo
 
 To add a new data source:
 
-1. From the left sidebar, select **Data sources**.
-2. On the **Data sources** page, select **Add**.
+1. Go to **Data sources**.
+2. Select **Add**.
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/data-sources.png" alt=""><figcaption><p>Use the Data sources page to add and manage connected sources.</p></figcaption></figure></div>
 
 3. On the **Connect data source** page, do the following:
-   1. Select the source you want to add, for example, **AWS**, **Azure**, or **GCP**.&#x20;
+   1. Select the source to add, for example, **AWS**, **Azure**, or **GCP**.&#x20;
    2. Select the connection type:
       1. **AWS** – Choose whether to connect a root account or a linked account.
       2. **Azure** – Choose whether to connect a tenant or a subscription.&#x20;
       3. **GCP** – Choose whether to connect a tenant or a project. &#x20;
-4. Enter the account credentials. The fields and options vary depending on the source you are connecting.
+4. Enter the account credentials. The fields and options vary depending on the source.
 5. Select **Connect**.
 
 The **Data sources** page displays connected cloud accounts and subscriptions, including current costs, forecasted costs, billing information, and entitlement status.&#x20;

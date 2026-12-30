@@ -8,12 +8,12 @@ You can manage existing rules and search for specific rules using filters such a
 
 ### View assignment rules
 
-1. Navigate to the **Pools** page.&#x20;
+1. Go to **Pools**.&#x20;
 2. Select **Configure assignment rules**. The list of rules is displayed.&#x20;
 
 <figure><img src="../../.gitbook/assets/assignment_rules.png" alt=""><figcaption><p>Use the Assignment rules page to view all rules.</p></figcaption></figure>
 
-For each rule, you can view the following details:
+For each rule, review the following details:
 
 * **Name** – The name of the rule. Active rules are marked with green dots next to their names, and inactive ones are marked with grey dots.
 * **Assign to** – The pool and the owner to whom the resource is assigned.

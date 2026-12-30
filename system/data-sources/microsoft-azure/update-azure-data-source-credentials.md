@@ -22,7 +22,7 @@ Before updating the data source credentials, ensure that:
 
 To update the client secret used by an Azure data source:
 
-1. Navigate to the **Data Sources** page.
+1. Go to **Data Sources**.
 2. Select the Azure data source you want to update.
 3. On the data source details page, select **Update Credentials**.
 4. Enter the new client **secret value**.&#x20;

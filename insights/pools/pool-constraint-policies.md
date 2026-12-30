@@ -8,7 +8,7 @@ Only individuals with a **Manager** role can enforce shared constraints across t
 
 To configure pool constraint policies:
 
-1. Navigate to the **Pools** page.&#x20;
+1. Go to **Pools**.&#x20;
 2. Select the desired pool group or subpool.
 3. Go to the **Constrains** tab and select the edit icon.
 4. Enter values in the **TTL** (Time-to-live) or **Daily expense limit** fields.&#x20;

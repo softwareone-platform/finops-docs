@@ -1,4 +1,4 @@
-# Reapply Ruleset
+# Reapply ruleset
 
 The **Re-apply ruleset** option initiates a new check of the already assigned resources against the current ruleset.
 
@@ -12,8 +12,8 @@ The option to reapply a ruleset is only available to individuals with Organizati
 
 To reapply a ruleset:
 
-1. Navigate to the **Pools** page.&#x20;
+1. Go to **Pools**.&#x20;
 2. Select **Configure assignment rules**, then select **Re-apply ruleset**.
-3. Choose whether to reapply the ruleset to the resources in the **entire organization** or a **specific pool**.&#x20;
+3. Choose whether to reapply the ruleset to resources in the **entire organization** or a **specific pool**.&#x20;
 4. If you selected **Specific pool**, choose the pool from the list. Optionally, select **With sub-pools** to include sub-pools.
 5. Select **Run** to start the process.

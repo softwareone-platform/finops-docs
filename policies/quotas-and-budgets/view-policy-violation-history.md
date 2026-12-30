@@ -8,10 +8,10 @@ Violated policies are displayed in red on the **Quotas and budgets** page.
 
 To view the policy violation history:
 
-1. Navigate to the **Quotas and budgets** page.
-2. In the list of policies, find the policy for which you want to view the violation history.
+1. Go to **Quotas and budgets**.
+2. Find the policy for which you want to view the violation history.
 3. Select the policy name.
 4. On the policy details page, use the **Policy Violations History** section to view details including:
    1. The date and time when the policy violation occurred.
-   2. The budgeted expense value vs the actual expense.
+   2. The budgeted expense value vs. the actual expense.
    3. The resources linked to the quota or budget.

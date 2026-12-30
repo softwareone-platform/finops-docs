@@ -14,9 +14,10 @@ The notifications are organized into various categories, including:
 
 To manage your email notifications:
 
-1. Navigate to the **Settings** page, then select the **Email notifications** tab.
-2. Select the arrow next to each category to expand it and view the individual notification types. A list of alerts appears, along with toggle switches to enable or disable them.
-3. Use the toggle button to manage your preferences:
+1. Go to **Settings**.
+2. Select the **Email notifications** tab.
+3. Select the arrow next to each category to expand it and view the individual notification types. A list of alerts appears, along with toggle switches to enable or disable them.
+4. Use the toggle button to manage your preferences:
    * Purple (On) – You will receive email notifications.
    * Gray (Off) – You won't receive email notifications.
 

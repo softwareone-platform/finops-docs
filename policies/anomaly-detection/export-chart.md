@@ -1,4 +1,4 @@
-# Export Chart
+# Export chart
 
 The **Export chart** option on the policy details page allows you to download the chart as a PNG file.&#x20;
 
@@ -10,10 +10,10 @@ By default, the chart displays data categorized by service along with daily expe
 
 To export the chart as a PNG file:
 
-1. Navigate to the **Anomaly detection** page.
+1. Go to **Anomaly detection**.
 2. Select the desired policy.
 3. On the policy details page, do the following:
    1. Select the required category. By default, the **Service** category is selected.
    2. Choose whether you want the chart to display daily, weekly, or monthly expenses. By default, the **Daily** option is selected.
    3. Use the slider to show or hide legends on the chart.
-4. Select **Export chart** to download the chart to your system.
+4. Select **Export chart** to download the chart.

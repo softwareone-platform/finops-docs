@@ -12,7 +12,7 @@ You can also share the perspective URL with others in your organization, and del
 
 To save a custom perspective:
 
-1. From the left sidebar, select **Resources**.
+1. Go to **Resources**.
 2. Select **Save perspective**.
 3. Under **Save as**, enter a name for your custom perspective, then select **Save**. The configuration is saved as a perspective.
 
@@ -39,4 +39,4 @@ To delete a perspective:
 
 <figure><img src="../../.gitbook/assets/delete-perspective.png" alt=""><figcaption><p>The Actions column containing an option to delete a perspective.</p></figcaption></figure>
 
-4. In the **Delete perspective** panel, select **Delete** again to confirm the action.
+4. In **Delete perspective**, select **Delete** to confirm.

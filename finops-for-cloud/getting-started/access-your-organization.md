@@ -8,7 +8,7 @@ FinOps for Cloud provides different experiences for first-time access, depending
 
 ### FinOps for Cloud administrators
 
-Once we process your order, the organization administrator will receive a password recovery email containing a verification code. This email will be sent to the address specified during the ordering process.
+After we process your order, the organization administrator will receive a password recovery email containing a verification code. This email is sent to the address specified during the ordering process.
 
 To set up a new password and sign in, the organization administrator must follow these steps:
 
@@ -17,14 +17,14 @@ To set up a new password and sign in, the organization administrator must follow
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/password_recovery.png" alt="" width="563"><figcaption><p>Select <strong>Recover password</strong> to set up your new password.</p></figcaption></figure></div>
 
-3. Enter the verification code from the email and select **Confirm**.
+3. Enter the verification code from the email, then select **Confirm**.
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (1) (1).png" alt="" width="484"><figcaption><p>Provide the email verification code.</p></figcaption></figure></div>
 
-4. Enter your new password and confirm it matches the one you just entered. Then, select **Reset password**.
-5. Select **Proceed to FinOps for Cloud** to sign in to your organization.
+4. Enter your new password and confirm it matches the password you just entered. Select **Reset password**.
+5. Select **Proceed to FinOps for Cloud**.
 
-After signing in, you must connect your data source to FinOps. For more information, see [Add Data Sources](data-sources.md).
+After signing in to your organization, you must connect a supported data source. For more information, see [Add data sources](data-sources.md).
 
 ### FinOps for Cloud users
 

@@ -21,12 +21,13 @@ FinOps for Cloud sends notifications about violated constraints and doesn't inte
 
 To apply constraints to a resource:
 
-1. On the **Resources** page, select the required resource.
-2. On the resource details page, select the **Constraints** tab.
+1. On the **Resources** page, select a resource.
+2. Select the **Constraints** tab.
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/resources_constraints.png" alt=""><figcaption><p>The Constraints tab on the resource details page.</p></figcaption></figure></div>
 
-3. Use the slider to enable the required setting. Then, select Edit to enter the value. When done, select <img src="../../.gitbook/assets/icon_check.png" alt="pencil" data-size="line"> to save your changes.
+3. Use the slider to enable the required setting, then select **Edit** to enter the value.&#x20;
+4. Select <img src="../../.gitbook/assets/icon_check.png" alt="pencil" data-size="line"> to save your changes.
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/resources_constraints_tab.png" alt=""><figcaption><p>Available constraint type</p></figcaption></figure></div>
 
