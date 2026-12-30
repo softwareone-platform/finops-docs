@@ -1,5 +1,5 @@
 # Default owners for everything in this repository.
-* @smeeks-swo @Tomasz-Pokarowski-SWO @bhanusharma-IE
+* @Tomasz-Pokarowski-SWO @bhanusharma-IE
 
 # Changes to this file need platform-team approval (Governance Model §7.3).
 /.github/CODEOWNERS @softwareone-platform/shared-services-devops
