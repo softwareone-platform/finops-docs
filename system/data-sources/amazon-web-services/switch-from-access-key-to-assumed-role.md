@@ -1,41 +1,39 @@
----
-description: >-
-  Using an assumed role to connect your AWS account to FinOps for Cloud is the
-  recommended approach. Follow this guide to switch your existing AWS accounts
-  using an access key to use an assumed role.
----
-
 # Switch from access key to assumed role
 
-For more information on access keys vs assumed roles, read our documentation here: [.](./ "mention").
+This topic describes how to switch your existing AWS accounts using an access key to use an assumed role.&#x20;
 
-{% hint style="warning" %}
+Using an assumed role is the recommended method to connect your AWS account to FinOps for Cloud. For more information about the differences between access keys and assumed roles, see [Amazon Web Services](./).
+
+### Switch from using an access key to an assumed role
+
+{% hint style="info" %}
 Switching from an access key to an assumed role is permanent. After you make this change, you can’t switch back to using an access key for this data source.
 
-If you later want to use an access key again, you’ll need to delete the data source and recreate it with access key credentials. This will delete all existing data for this data source and require a full reimport of the resource and billing data.
-
-If you are changing an AWS Organizations management account, this will also affect the billing data of any member account data sources linked to that management account.
+* If you want to use an access key again, you must delete the data source and recreate it with access key credentials. This will delete all existing data for this data source and require a full reimport of the resource and billing data.
+* If you are changing an AWS Organizations management account, this will also affect the billing data of any member account data sources linked to that management account.
 {% endhint %}
 
-## Switch from using an access key to an assumed role
+To switch from using an access key to an assumed role:
 
 {% stepper %}
 {% step %}
-#### Create a new IAM role
+**Create a new IAM role**
 
-If you are currently using access keys, you may not have configured an IAM role with a trust policy. To do this, follow the instructions under **Creating a new IAM role** on this page: [#aws-iam-assumed-role](configure-aws-access.md#aws-iam-assumed-role "mention")
+If you are currently using access keys, you may not have configured an IAM role with a trust policy. To do this, follow the instructions in [Create a new IAM role](configure-aws-access.md#create-a-new-iam-role).&#x20;
 {% endstep %}
 
 {% step %}
-#### Update your AWS data source in FinOps for Cloud
+**Update your AWS data source in FinOps for Cloud**
 
-1. Navigate to **Data sources** in FinOps for Cloud
-2. Click on the AWS data source you wish to change to an assumed role.
-3. Click on **Update credentials** at the top right of the data source details screen.
-4. Under the **Authentication** heading, toggle the authentication type to **Assumed role**.
-5. Enter the name of your assumed role in the **Assumed Role Name** field.
-6. Click **Save**.
+To update your data source:
+
+1. Go to **Data sources** in FinOps for Cloud.
+2. Select the AWS data source you want to change to an assumed role.
+3. Select **Update credentials**.
+4. Under **Authentication**, toggle the authentication type to **Assumed role**.
+5. In **Assumed Role Name**, enter a name for your assumed role.
+6. Select **Save**.
 {% endstep %}
 {% endstepper %}
 
-Once you have switched from using an access key to an assumed role, the billing import and resource discovery for the account in question will continue uninterrupted.
+After switching from an access key to an assumed role, billing imports and resource discovery for the relevant account will continue without interruption.

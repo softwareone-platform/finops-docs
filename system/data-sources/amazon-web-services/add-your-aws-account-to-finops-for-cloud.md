@@ -1,12 +1,8 @@
----
-description: >-
-  The final step in configuring your AWS account for FinOps for Cloud is to add
-  the AWS data source.
----
-
 # Add your AWS account to FinOps for Cloud
 
-### Adding a management or standalone AWS account
+The final step in configuring your AWS account for FinOps for Cloud is to add the AWS data source.
+
+### Add a management or standalone AWS account
 
 The steps to add a management account or a standalone account are similar.
 
@@ -21,7 +17,7 @@ When setting up AWS data sources using an **Assumed Role**, providing an **Exter
 
 <div data-with-frame="true"><figure><img src="../../../.gitbook/assets/image (4).png" alt="" width="563"><figcaption><p>Adding a management account to FinOps for Cloud using an assumed role</p></figcaption></figure></div>
 
-### Adding a member AWS account
+### Add a member AWS account
 
 The steps to add a member account that already has its management account added to FinOps for Cloud are simpler.
 
