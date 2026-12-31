@@ -17,4 +17,4 @@ To delete a pool:
 3. Select **I understand and want to delete this pool**.
 4. Select **Delete** to confirm.
 
-When the pool is deleted, all resources from that pool are reassigned to its parent pool. Any rules that previously referenced the deleted pool are automatically redirected to the root pool.
+When a pool is deleted, all resources from that pool are reassigned to its parent pool. Any rules that previously referenced the deleted pool are automatically redirected to the root pool.

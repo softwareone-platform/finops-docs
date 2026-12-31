@@ -53,13 +53,11 @@ You must have **Owner** or **User Access Administrator** permissions on the subs
 
 1. In the top search field of the Azure Portal, search for **Subscriptions**.
 2. For each subscription you wish to add to FinOps for Cloud, add the **Reader** role as follows:
-   1. Select the specific subscription, then click on **Access control (IAM)** in the left menu.
-   2. Click **+ Add** and select **Add role assignment**.
+   1. Select the specific subscription, then select **Access control (IAM)** in the left menu.
+   2. Select **+ Add**, then select **Add role assignment**.
    3. On the **Role** tab, search for and select the **Reader** role.
    4. On the **Members** tab, set "Assign access to" to **User, group, or service principal**.
-   5. Click **+ Select members**, search for `FinOpsForCloud`, and select it.
-   6. Click **Review + assign** to finalize.
+   5. Select **+ Select members**, search for `FinOpsForCloud`, and select it.
+   6. Select **Review + assign** to finalize.
 
-### Next steps
-
-When you have completed these steps, you are ready to [add-your-azure-subscriptions-to-finops-for-cloud.md](add-your-azure-subscriptions-to-finops-for-cloud.md "mention").
+After completing these steps, add your Azure subscriptions to FinOps for Cloud. For details, see [Add Azure subscriptions to FinOps for Cloud](add-your-azure-subscriptions-to-finops-for-cloud.md).

@@ -38,7 +38,7 @@ To join your organization:
 
 2. Enter your full name and password.&#x20;
 3. Confirm that your new password matches the one you entered in the **Password** field, then select **Register**. You'll receive a verification code by email.
-4. Enter the verification code to confirm your email, then verify your email and select **Confirm**. You are directed to FinOps for Cloud.&#x20;
-5. Select **Accept** to join your organization and start using FinOps for Cloud.
+4. Enter the verification code to confirm your email, then verify your email and select **Confirm**.&#x20;
+5. Select **Accept** to join your organization.
 
 <div data-with-frame="true"><figure><img src="../../.gitbook/assets/accept_invitation.png" alt=""><figcaption><p>Accept your pending invitation.</p></figcaption></figure></div>

@@ -89,7 +89,7 @@ These notifications can be managed from the **Settings** page. For details, see 
 You can download your resources, charts, and lists of users.
 
 * To download your charts, use the **Export chart** option on the **Resources** page. The charts will be downloaded as PNG files. For details, see [Export chart](../../policies/anomaly-detection/export-chart.md).
-* To download your list of users, use the **Download** option on the **User Management** page. You can download the list as a spreadsheet or a JSON file. For details, see [Download Users](../../system/user-management/download-users.md).
+* To download your list of users, use the **Download** option on the **User Management** page. You can download the list as a spreadsheet or a JSON file. For details, see [Download Users](/broken/pages/vrLJ0gloIFhdDlBzVU6e).
 * To download the Cost Explorer data as a PDF, select the **Download** option on the **Cost Explorer** page. For details, see [Cost Explorer](../../analysis/cost-explorer.md).
 
 </details>

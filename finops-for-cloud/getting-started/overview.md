@@ -1,6 +1,6 @@
 # Navigate the user interface
 
-After signing in to FinOps for Cloud, you will see the Home page first.
+After signing in to FinOps for Cloud, you will see the **Home** page first.
 
 The **Home** page is a dashboard displaying your organization’s current spending and projected expenses for the upcoming month.&#x20;
 
@@ -21,7 +21,7 @@ The following sections are available on the dashboard. Note that selecting the f
 The sidebar on the left is the main navigation menu containing these options:
 
 * [Recommendations](../../insights/recommendations/) – Displays all recommendations so you can get the most out of your connected data sources.&#x20;
-* [Resources ](../../insights/resources/)– Allows you to view and allocate your expenses for the cloud resources, monitor their performance, and set constraints. See Resources to learn about organizing and categorizing resources based on your specific requirements.
+* [Resources ](../../insights/resources/)– Allows you to view and allocate expenses for cloud resources, monitor their performance, and set constraints. See Resources to learn about organizing and categorizing resources based on your specific requirements.
 * [Pools ](../../insights/pools/)– Displays pools with limits or projected expenses. You can categorize resources into a hierarchy of pools manually or using assignment rules.&#x20;
 * [Cost explorer](../../analysis/cost-explorer.md) – Allows you to visualize your expenses.
 * [Cost map](../../analysis/cost-map/) – Displays a breakdown of expenses and network traffic using an interactive map. You can view expenses by geographic location and service to identify areas of high spending.&#x20;
@@ -31,7 +31,7 @@ The sidebar on the left is the main navigation menu containing these options:
 * [User management](../../system/user-management/) – Allows you to invite new members to your organization and manage existing members.
 * [Data sources](../../system/data-sources/) – Enables you to add your billing data sources to FinOps for Cloud.
 * [Events ](../../system/events.md)– Lets you see all events that have occurred within your organization. The events include informational messages, warnings, and error messages.
-* [Settings ](../../system/settings/)– Allows you to view organization details, view pending invitations, and manage email notifications.&#x20;
+* [Settings ](../../system/settings/)– Allows you to view organization details and pending invitations, and manage email notifications.&#x20;
 
 ### Organization selector <a href="#organization-selector" id="organization-selector"></a>
 
@@ -46,7 +46,7 @@ Organizations that require attention or optimization are highlighted in red. Del
 
 ### Language selector <a href="#organization-selector" id="organization-selector"></a>
 
-The **Language** selector is available in the header and allows you to choose your preferred display language.&#x20;
+The **Language** selector in the header allows you to choose your preferred display language.&#x20;
 
 To change the language, select a language from the **Language** list.
 

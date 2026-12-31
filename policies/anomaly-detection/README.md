@@ -21,10 +21,10 @@ When creating policies, you can also define the evaluation period, thresholds, a
 
 ### Additional actions <a href="#additional-actions" id="additional-actions"></a>
 
-From the **Anomaly detection** page, you can create new policies and view existing policies. You can also do the following:
+From the **Anomaly detection** page, you can create new policies and view existing policies. You can also:
 
 * Select a policy to view detailed policy information, including violations if applicable.
 * Search for a specific policy by its name or description.&#x20;
-* Track the dynamics in the **Status** column and hover over it to see both the average and current values.
+* Track the dynamics in the **Status** column and hover over it to see the average and current values.
 * Check the instances where the policy is applicable. An en dash (–) in the **Filters** column means the policy applies to all cases.
-* View the resources connected to the policy by selecting the **Show resources** icon in the **Actions** column.&#x20;
+* View the resources connected to the policy by selecting **Show resources** under **Actions**.&#x20;

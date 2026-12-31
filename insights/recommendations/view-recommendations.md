@@ -7,7 +7,7 @@ This topic describes how to view and filter recommendations, review potential sa
 To view recommendations:
 
 1. Go to **Recommendations**.
-2. (Optional) Select one or more billing data sources for which you want to view recommendations. For information about supported sources and how to add them, see [Add data sources](../../finops-for-cloud/getting-started/data-sources.md).
+2. (Optional) Select one or more billing data sources for which you want to view recommendations. For details on supported sources, see [Add data sources](../../finops-for-cloud/getting-started/data-sources.md).
 3. (Optional) Select a category. By default, **All** is selected, and all recommendations are displayed. You can filter recommendations by **Savings**, **Security**, **Critical**, or **Non-empty**.
 4. (Optional) Select one or more services.
 5. (Optional) Choose whether to display recommendations as cards or a table.

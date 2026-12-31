@@ -2,7 +2,9 @@
 
 When setting up your organization, it's important to consider the roles required for your account members.&#x20;
 
-In FinOps for Cloud, the available roles include Organization Manager, Manager, Engineer, and Member. For a description of these roles, see [User management](../../system/user-management/). Once you've identified the appropriate roles for each individual you want to add to your account, open **User management** to start adding new users.&#x20;
+In FinOps for Cloud, the available roles include Organization Manager, Manager, Engineer, and Member. For a description of these roles, see [User management](../../system/user-management/).&#x20;
+
+Once you've identified the appropriate roles for each individual you want to add to your account, go to **User management** to start adding new users.&#x20;
 
 ### Invite users to your organization
 

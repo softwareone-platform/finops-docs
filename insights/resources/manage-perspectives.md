@@ -36,7 +36,4 @@ To delete a perspective:
 1. On the **Resources** page, select **Perspectives**.
 2. Select the **See all Perspectives** link.&#x20;
 3. From the available perspectives, find the one you want to delete. Then, under **Actions**, select the delete icon.
-
-<figure><img src="../../.gitbook/assets/delete-perspective.png" alt=""><figcaption><p>The Actions column containing an option to delete a perspective.</p></figcaption></figure>
-
 4. In **Delete perspective**, select **Delete** to confirm.

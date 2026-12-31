@@ -1,4 +1,4 @@
-# Savings Optimization Recommendations
+# Savings optimization recommendations
 
 {% hint style="info" %}
 All parameters in **bold** are custom parameters. You can change the parameters by selecting<img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAAAXNSR0IArs4c6QAAAw9JREFUeF7tnMuNE0EQhqs6Bx4ZIMGBAOAA0zbIhABEAAJiYREbwUIIrMDugQMEwAEkMuCRwxQarediCTHdas3fZf0+rrq6Zr6va3ddU7YKX1ACCs3O5EIB4ENAARQAJgBOzwqgADABcHpWAAWACYDTswIoAEwAnJ4VQAFgAuD0rAAKABMAp2cFUEAega7rNiKyCSFcM7ObY7Sqfh2G4YeInPd9f563I3a1qwqIMZ6JyKP/IHuTUnqMxTo/uxsBMUabf1siKSUX9+biImOMz0XkZY4AEXmRUjrJjFl8efMC1uv1rWEYPpeQCSHc3m63X0pil4ppXkCM8bWIPCkEcppSeloYu0iYBwEfReROIY1PKaW7hbGLhDUvoOu636p6qYSGmf3p+/5ySexSMc0LiDH+FJErhUB+pZSuFsYuEta8gNVq9d7M7pXQUNUPu93ufknsUjHNC+i67kRVn5UAMbNXfd+P/8I2+/IgYKOq70oImtmD1lsTzQsYwc9sQRw6ctGScCFgL4GtiJJfAzVjZrYkXLQgJi5uKmC64H1r4qGIXDezG+PPVfWbiHwPIbxtvfVweCDdCahZUS3sRQFgCxRAAWAC4PSsAAoAEwCnZwVQAJgAOL27CuBcEPDEzGzKuWjCuWtFcC4Ie/I5F4Tiz7kgFPl9Xs4F4QVwLgjpgHNBSPoXz4M5F4R0wLkgJH0R4VwQXgDngsAOOBeEFjDmZyuiAQucC2pAAueCGpBwTJfg7oHMMcEf74UCwEYpgALABMDpWQEUACYATs8KoIA8ApwLyuNVdTXngqrizNuMzbg8XlVXz2zCHeZ08WG95v8Icy6o6lnO34xzQfnMqkbEGDkXVJVo5macC8oEVns554JqE83cj3NBmcBqL+dcUG2imfuNrQd+X1AmtNrLZ7YgDtO6+KhS82/EJqpsRdQ+1gX7zWxJuGhBTLfvpgKmC+ZcUMHJZci/CbirgGOTSQFgoxRAAWAC4PSsAAoAEwCnZwVQAJgAOD0rgALABMDpWQEUACYATs8KoAAwAXB6VgBYwF/mZEdwBsiwPwAAAABJRU5ErkJggg==" alt="<svg xmlns=&#x22;http://www.w3.org/2000/svg&#x22; height=&#x22;24px&#x22; viewBox=&#x22;0 -960 960 960&#x22; width=&#x22;24px&#x22; fill=&#x22;#434343&#x22;><path d=&#x22;M480-160q-33 0-56.5-23.5T400-240q0-33 23.5-56.5T480-320q33 0 56.5 23.5T560-240q0 33-23.5 56.5T480-160Zm0-240q-33 0-56.5-23.5T400-480q0-33 23.5-56.5T480-560q33 0 56.5 23.5T560-480q0 33-23.5 56.5T480-400Zm0-240q-33 0-56.5-23.5T400-720q0-33 23.5-56.5T480-800q33 0 56.5 23.5T560-720q0 33-23.5 56.5T480-640Z&#x22;/></svg>" data-size="line">on the card and selecting **Settings**.
@@ -15,7 +15,7 @@ Images that haven't been used for a while might be subject to deletion, which wo
 * The image creation date was more than 1 week ago.
 * No instances have been created from/related to this image in the past **7 days**.
 
-You can download the list of obsolete images as JSON for subsequent automated processing with the help of [Cleanup Scripts](../clean-up-scripts-based-on-recommendations.md).
+You can download the list of obsolete images as JSON for subsequent automated processing with the help of [Cleanup Scripts](clean-up-scripts-based-on-recommendations.md).
 
 ### Obsolete snapshots <a href="#obsolete-snapshots" id="obsolete-snapshots"></a>
 
@@ -25,7 +25,7 @@ Redundant and old snapshots save up on storage expenses if deleted. You can down
 * No AMIs are created from this EBS snapshot.
 * It hasn't been used for volume creation for the last **4 days**.
 
-The list of obsolete snapshots can be downloaded as JSON for subsequent automated processing with the help of [Cleanup Scripts](../clean-up-scripts-based-on-recommendations.md).
+The list of obsolete snapshots can be downloaded as JSON for subsequent automated processing with the help of [Cleanup Scripts](clean-up-scripts-based-on-recommendations.md).
 
 ### Obsolete IPs <a href="#obsolete-ips" id="obsolete-ips"></a>
 
@@ -39,7 +39,7 @@ Obsolete IPs can be tracked for Azure and AWS clouds to reduce expenses. The fol
 
 Notification about volumes that haven't been attached for more than one day. These are considered to be forgotten or no longer relevant. We recommend that you delete such resources.
 
-You can download the list of unattached volumes as JSON for subsequent automated processing with the help of [Cleanup Scripts](../clean-up-scripts-based-on-recommendations.md).
+You can download the list of unattached volumes as JSON for subsequent automated processing with the help of [Cleanup Scripts](clean-up-scripts-based-on-recommendations.md).
 
 ### Underutilized instances <a href="#underutilized-instances" id="underutilized-instances"></a>
 
@@ -93,7 +93,7 @@ The instances in the list are active and have been identified as sustained compu
 
 Detection of inactive, non-deallocated machines that have not been running for more than **1 day** and are still billed by the cloud.
 
-You can download the list of non-deallocated VMs as JSON for subsequent automated processing with the help of [Cleanup Scripts](../clean-up-scripts-based-on-recommendations.md).
+You can download the list of non-deallocated VMs as JSON for subsequent automated processing with the help of [Cleanup Scripts](clean-up-scripts-based-on-recommendations.md).
 
 ### Instances eligible for generation upgrade <a href="#instances-eligible-for-generation-upgrade" id="instances-eligible-for-generation-upgrade"></a>
 

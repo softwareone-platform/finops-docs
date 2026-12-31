@@ -21,6 +21,6 @@ To download the chart as a PNG image file, select **Export data**.
 
 On the **Resources** page, you can do the following:
 
-* Save, apply, and manage your existing perspectives. A perspective is a customized view containing filters and settings you have specified. For more details, see [Manage Perspectives](manage-perspectives.md).
-* Download a list of resources in the Excel or JSON format. For more details, see [Download Resources](download-resources.md).
-* View the full details of a resource and apply constraints to a specific resource using the resource details page. For more details, see [View Resource Details](view-resource-details.md) and [Apply Constraints](resources-constraint-policies.md).
+* Save, apply, and manage your existing perspectives. A perspective is a customized view containing filters and settings you have specified. For more details, see [Manage perspectives](manage-perspectives.md).
+* Download a list of resources in the Excel or JSON format. For more details, see [Download resources](download-resources.md).
+* View the full details of a resource and apply constraints to a specific resource using the resource details page. For more details, see [View resource details](view-resource-details.md) and [Apply constraints](resources-constraint-policies.md).

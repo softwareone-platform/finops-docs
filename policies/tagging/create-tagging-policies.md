@@ -1,10 +1,12 @@
-# Create tagging policies
+# Create tagging policy
 
-Organization Managers create new tagging policies by using the **Add** option on the **Tagging policies** page. Multiple policies can be created; for instance, you can create one policy that applies to all resources and another policy that applies to specific resource types.
+Organization Managers create new tagging policies using the **Add** option on the **Tagging policies** page.&#x20;
 
-After entering the policy details and filters, you can save the policy to begin monitoring. This ensures that the policy is applied to relevant resources and helps ensure compliance with the organization's tagging standards.
+Multiple policies can be created; for example, one policy can apply to all resources, while another can target specific resource types.
 
-### Creating a tagging policy
+After you enter the policy details and set the filters, you can save the policy to start monitoring. This ensures that the policy is applied to the appropriate resources, helping to maintain compliance with the organization's tagging standards.
+
+### Create a new tagging policy
 
 To create a new tagging policy:
 
@@ -22,4 +24,4 @@ To create a new tagging policy:
 6. (Optional) Use filters to apply additional tagging rules.
 7. Select **Save** to finish creating the policy.&#x20;
 
-Once the policy is created, FinOps for Cloud sends an email notification to the Organization Manager when the policy is violated.&#x20;
+When the policy is created, FinOps for Cloud sends an email to the Organization Manager each time the policy is violated.&#x20;

@@ -4,7 +4,7 @@ The **Export chart** option on the policy details page allows you to download th
 
 By default, the chart displays data categorized by service along with daily expenses. You can modify these settings using the **Categorize by** and **Expenses** options. Additionally, you can hover over the chart to view detailed information.
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/anomaly_detection_details.png" alt=""><figcaption><p>The Export chart option to download the chart as a PNG file.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/anomaly_detection_details.png" alt=""><figcaption><p>Select Export chart to download the chart as a PNG file.</p></figcaption></figure></div>
 
 ### Export a chart
 

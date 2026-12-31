@@ -22,9 +22,8 @@
 ## Insights
 
 * [Recommendations](insights/recommendations/README.md)
-  * [Recommendation categories](insights/recommendations/recommendation-categories/README.md)
-    * [Savings optimization recommendations](insights/recommendations/recommendation-categories/savings-optimization-recommendations.md)
-    * [Security recommendations](insights/recommendations/recommendation-categories/security-recommendations.md)
+  * [Savings optimization recommendations](insights/recommendations/savings-optimization-recommendations.md)
+  * [Security recommendations](insights/recommendations/security-recommendations.md)
   * [View recommendations](insights/recommendations/view-recommendations.md)
   * [Customize recommendations](insights/recommendations/customize-recommendations.md)
   * [Clean-up scripts based on recommendations](insights/recommendations/clean-up-scripts-based-on-recommendations.md)
@@ -44,22 +43,21 @@
 ## Policies
 
 * [Anomaly detection](policies/anomaly-detection/README.md)
-  * [Create anomaly detection policies](policies/anomaly-detection/create-anomaly-detection-policies.md)
-  * [Manage anomaly detection policies](policies/anomaly-detection/manage-anomaly-detection-policies.md)
+  * [Create anomaly detection policy](policies/anomaly-detection/create-anomaly-detection-policies.md)
+  * [Manage anomaly detection policy](policies/anomaly-detection/manage-anomaly-detection-policies.md)
   * [Export chart](policies/anomaly-detection/export-chart.md)
 * [Quotas and budgets](policies/quotas-and-budgets/README.md)
-  * [Create quota or budget policies](policies/quotas-and-budgets/create-quotas-or-budget-policies.md)
+  * [Create quota or budget policy](policies/quotas-and-budgets/create-quotas-or-budget-policies.md)
   * [Manage quota or budget](policies/quotas-and-budgets/manage-quota-or-budget.md)
   * [View policy violation history](policies/quotas-and-budgets/view-policy-violation-history.md)
 * [Tagging policies](policies/tagging/README.md)
-  * [Create tagging policies](policies/tagging/create-tagging-policies.md)
-  * [Edit or delete tagging policies](policies/tagging/edit-or-delete-tagging-policies.md)
+  * [Create tagging policy](policies/tagging/create-tagging-policies.md)
+  * [Edit or delete tagging policy](policies/tagging/edit-or-delete-tagging-policies.md)
 
 ## System
 
 * [User management](system/user-management/README.md)
   * [View and manage users](system/user-management/view-and-manage-users.md)
-  * [Download users](system/user-management/download-users.md)
 * [Data sources](system/data-sources/README.md)
   * [Amazon Web Services](system/data-sources/amazon-web-services/README.md)
     * [Create Cost and Usage Reports](system/data-sources/amazon-web-services/create-cost-and-usage-reports.md)
